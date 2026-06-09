@@ -1,0 +1,6 @@
+[02/06/2026 12:39:55] jogador:yuri Pontuação: 6533 pontos
+[02/06/2026 12:40:48] jogador:davila Pontuação: 11695 pontos
+[02/06/2026 12:43:53] jogador:teste3 Pontuação: 942 pontos
+[02/06/2026 12:44:14] jogador:test4 Pontuação: 1953 pontos
+[02/06/2026 12:44:35] jogador:final Pontuação: 149 pontos
+[04/06/2026 19:16:57] jogador:davi Pontuação: 14296 pontos
